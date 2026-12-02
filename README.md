@@ -1,4 +1,4 @@
-# CreditBridge: Explainable and Auditable Credit-Risk Scoring
+# CreditBridge: An Explainable and Auditable Framework for Fair Personal Loan Credit Risk Scoring
 
 CreditBridge is an academic data science project that develops and evaluates a framework for personal loan credit-risk scoring. It uses machine learning to rank applicants by default risk, examine influential predictors, and assess whether model outcomes differ across applicant groups.
 
