@@ -38,7 +38,7 @@ The complete project is organized under C:\CS703\ as follows:
 | `data/` | ` Raw LendingClub and Home Credit datasets `|
 | `logs/` | `cleaning_log.csv`, `construction_log.csv`, `formatting_log.csv`, `hc_screen.csv`, `lc_roles.json`, `hc_roles.json`, `final_roles.json` |
 | `Outputs/` | ` Prepared datasets, variable-role configuration, model results, predictions, tuning outputs, and processing logs ` |
-|`Supporting_Files/` | `upporting variable-role configuration files` |
+|`Supporting_Files/` | `Supporting variable-role configuration files` |
 
 The raw datasets and generated output files are provided separately with the course submission because of their file sizes.
 
