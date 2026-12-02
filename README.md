@@ -54,15 +54,13 @@ The project uses C:\CS703\ as its main working directory.
 
     b. Lendingclub.csv
 
-3. Open and run 03_preparation.ipynb from C:\CS703\Notebooks\.
+3. Open and run 03_preparation_demo.ipynb from C:\CS703\Notebooks\.
 
 4. Confirm that the prepared datasets and configuration files are generated in C:\CS703\Outputs\.
 
-5. Open and run 04_Data_Modeling.ipynb from C:\CS703\Notebooks\. This notebook uses the prepared datasets and configuration generated during data preparation.
+5. Open and run 04_Data_Modeling_demo.ipynb from C:\CS703\Notebooks\. This notebook uses the prepared datasets and configuration generated during data preparation.
 
 Run each notebook from beginning to end. Notebook 4 depends on the outputs produced by Notebook 3.
-
-The _demo notebooks are included as supporting demonstration versions of the two main workflows
 
 **Environment:** Python, pandas, numpy, scikit-learn 1.8.0, pyarrow. Random seed: 42.
 
