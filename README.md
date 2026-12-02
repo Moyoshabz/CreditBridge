@@ -20,9 +20,12 @@ The project uses two complementary lending datasets, LendingClub and Home Credit
 Raw datasets are not included in this repository because of their size and because redistribution permissions have not been confirmed. They must be obtained from their respective sources and supplied separately with the project files.
 
 Download them from the sources below.
-Home Credit Dataset: https://www.kaggle.com/datasets/datuman/home-credit-default-risk-train-data-tabular 
+Home Credit Dataset: 
+
+https://www.kaggle.com/datasets/datuman/home-credit-default-risk-train-data-tabular 
 
 LendingClub md5 (from Zenodo): `b019384d6bc65bf2a3e839362e4ff502`.
+
 https://zenodo.org/records/11295916
 
 ## Repository structure
