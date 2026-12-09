@@ -34,9 +34,8 @@ The complete project is organized under C:\CS703\ as follows:
 
 | Folder | Contents |
 |---|---|
-| `notebooks/` | `Data preparation, modeling, and demonstration notebooks` |
-| `data/` | ` Raw LendingClub and Home Credit datasets `|
-| `logs/` | `cleaning_log.csv`, `construction_log.csv`, `formatting_log.csv`, `hc_screen.csv`, `lc_roles.json`, `hc_roles.json`, `final_roles.json` |
+| `Data/` | ` Raw LendingClub and Home Credit datasets `|
+| `Notebooks/` | `Data preparation, modeling, and demonstration notebooks` |
 | `Outputs/` | ` Prepared datasets, variable-role configuration, model results, predictions, tuning outputs, and processing logs ` |
 |`Supporting_Files/` | `Supporting variable-role configuration files` |
 
