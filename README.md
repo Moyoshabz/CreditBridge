@@ -15,7 +15,7 @@ The project uses two complementary lending datasets, LendingClub and Home Credit
 | Access date | 2026-09-19 | 2026-09-19 |
 | Records x columns (raw) | 1,347,681 x 15 | 307,511 x 122 |
 | Target | `Default` (1 = charged off): 19.98% | `TARGET` (1 = payment difficulty): 8.07% |
-| Licence | **[Creative Commons Attribution 4.0 International]** |
+| Licence | Creative Commons Attribution 4.0 International (CC BY 4.0), as specified in the Zenodo record. | No separate licence was identified for the Kaggle-hosted copy. Users should review the dataset page and applicable original competition terms before reuse or redistribution. |
 
 Raw datasets are not included in this repository because of their size and because redistribution permissions have not been confirmed. They must be obtained from their respective sources and supplied separately with the project files.
 
