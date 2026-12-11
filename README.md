@@ -43,21 +43,23 @@ The raw datasets and generated output files are provided separately with the cou
 
 ## How to reproduce the Project
 
-The project uses C:\CS703\ as its main working directory.
+The project uses C:\CS703\ as its main working directory. (CreditBridge_Submission.zip) can be downloaded from this repo.
 
-1. Place the complete project folder at C:\CS703\.
+1. Download and extract CreditBridge_Submission.zip to the C:\ drive. This should create the project directory C:\CS703\.
 
-2. Ensure the raw datasets are available in C:\CS703\Data\:
+2. Confirm that the project files are in C:\CS703\.
+
+3. Ensure the raw datasets are available in C:\CS703\Data\:
 
     a. HomeCredit.csv
 
     b. Lendingclub.csv
 
-3. Open and run 03_preparation_demo.ipynb from C:\CS703\Notebooks\.
+4. Open and run 03_preparation_demo.ipynb from C:\CS703\Notebooks\.
 
-4. Confirm that the prepared datasets and configuration files are generated in C:\CS703\Outputs\.
+5. Confirm that the prepared datasets and configuration files are generated in C:\CS703\Outputs\.
 
-5. Open and run 04_Data_Modeling_demo.ipynb from C:\CS703\Notebooks\. This notebook uses the prepared datasets and configuration generated during data preparation.
+6. Open and run 04_Data_Modeling_demo.ipynb from C:\CS703\Notebooks\. This notebook uses the prepared datasets and configuration generated during data preparation.
 
 Run each notebook from beginning to end. Notebook 4 depends on the outputs produced by Notebook 3.
 
