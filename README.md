@@ -43,9 +43,9 @@ The raw datasets and generated output files are provided separately with the cou
 
 ## How to reproduce the Project
 
-The project uses C:\CS703\ as its main working directory. (CreditBridge_Submission.zip) can be downloaded from this repo.
+The project uses C:\CS703\ as its main working directory. **(CreditBridge_Submission.zip) can be downloaded from this repo**.
 
-1. Download and extract CreditBridge_Submission.zip to the C:\ drive. This should create the project directory C:\CS703\.
+1. Download and extract **CreditBridge_Submission.zip** to the C:\ drive. This should create the project directory C:\CS703\.
 
 2. Confirm that the project files are in C:\CS703\.
 
